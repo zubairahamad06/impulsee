@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Impulse Associates is a Chennai-based legal practice focused on real estate matters, property documentation, legal opinions and title due diligence.">
+  <title>About Us | Impulse Associates</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="Impulse Associates home">
+      <img class="brand-logo" src="assets/impulse-associates-logo.jpg" alt="Impulse Associates">
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html" class="">Home</a>
+      <a href="about.html" class="active">About Us</a>
+      <a href="services.html" class="">Services & Contact</a>
+      <a class="nav-cta" href="services.html#contact">Get in Touch ↗</a>
+    </nav>
+  </div>
+</header>
+
+
+<main>
+  <section class="page-hero"><div class="container"><div class="breadcrumb">02 / About Us</div><h1>About our firm</h1><p>Professional guidance built on trust, integrity and attention to detail.</p></div></section>
+  <section class="section">
+    <div class="container two-col">
+      <div class="copy-block"><span class="eyebrow">Who We Are</span><h2>A considered and dependable professional approach.</h2>
+        <p>Impulse Associates is a Chennai-based law firm focused on providing professional legal assistance, particularly in real estate, property documentation and related legal matters. We recognise that legal issues can be complex and that clients value clear information, careful attention and a dependable professional approach.</p>
+        <p>We begin by understanding the client's requirements, the nature of the matter and the relevant documentation. This helps us consider the issues involved and provide legal assistance within the scope of the engagement.</p>
+        <p>Our work is guided by professional ethics, thoroughness, open communication and a commitment to treating every matter with due care.</p>
+      </div>
+      <div class="approach-box"><span class="eyebrow">Our Approach</span><h3>Understand. Examine. Clarify.</h3><p>At Impulse Associates, we follow a thoughtful and systematic approach to every matter. We begin by understanding the client's requirements, carefully examining the relevant documents and identifying the legal aspects involved. We believe in clear communication, professional integrity and timely attention at every stage of the engagement.</p></div>
+    </div>
+  </section>
+  <section class="section" style="background:#f0eee9">
+    <div class="container">
+      <div class="section-heading"><span class="eyebrow">Our Vision & Mission</span><h2>Purpose guided by professional responsibility.</h2></div>
+      <div class="two-col">
+        <div class="copy-block"><h3>Our Vision</h3><p>To be a trusted legal practice recognised for professional integrity, thoughtful legal work and a consistent commitment to quality service.</p></div>
+        <div class="copy-block"><h3>Our Mission</h3><p>To provide responsible and practical legal assistance through careful examination, clear communication and a client-focused approach, while upholding the standards and ethics of the legal profession.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="section-heading"><span class="eyebrow">Our Core Values</span><h2>The principles behind our work.</h2></div>
+      <div class="values-grid">
+        <article class="value-item"><h3>Client Focus</h3><p>Understanding each client's requirements and keeping communication clear and purposeful.</p></article>
+        <article class="value-item"><h3>Integrity</h3><p>Upholding professional ethics, honesty, transparency and confidentiality.</p></article>
+        <article class="value-item"><h3>Respect</h3><p>Recognising the importance of every client, relationship and legal matter.</p></article>
+        <article class="value-item"><h3>Teamwork</h3><p>Working collaboratively and sharing knowledge to support careful and consistent service.</p></article>
+        <article class="value-item"><h3>Continuous Learning</h3><p>Keeping our legal knowledge and working practices current and improving our capabilities.</p></article>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div><img class="footer-logo" src="assets/impulse-associates-logo.jpg" alt="Impulse Associates"><div class="footer-tagline">Legal Excellence · Professional Integrity · Trusted Relationships</div></div>
+      <div class="footer-links"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services & Contact</a><a href="mailto:impulseassociate@gmail.com">Email</a></div>
+    </div>
+    <div class="footer-bottom"><span>IMPULSE ASSOCIATES | Chennai, Tamil Nadu, India</span><span>Copyright © 2026 Impulse Associates. All Rights Reserved.</span></div>
+  </div>
+</footer>
+<script>
+const toggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.nav-links');
+if (toggle && nav) toggle.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', String(open));
+  toggle.textContent = open ? '×' : '☰';
+});
+</script>
+
+</body>
+</html>

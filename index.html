@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Impulse Associates is a Chennai-based legal practice focused on real estate matters, property documentation, legal opinions and title due diligence.">
+  <title>Home | Impulse Associates</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="Impulse Associates home">
+      <img class="brand-logo" src="assets/impulse-associates-logo.jpg" alt="Impulse Associates">
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html" class="">About Us</a>
+      <a href="services.html" class="">Services & Contact</a>
+      <a class="nav-cta" href="services.html#contact">Get in Touch ↗</a>
+    </nav>
+  </div>
+</header>
+
+
+<main>
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">Chennai · Real estate & property law</span>
+        <h1>Clear legal guidance.<br><em>Careful attention.</em><br>Professional commitment.</h1>
+        <p class="hero-copy">Chennai-based legal practice with a focus on real estate matters, property documentation, legal opinions, title due diligence and related legal support.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="services.html">Explore Our Services <span>↗</span></a><a class="btn btn-outline" href="about.html">Discover Our Firm</a></div>
+      </div>
+      <aside class="hero-panel">
+        <div><div class="panel-symbol">§</div><div class="panel-rule"></div><div class="panel-quote">“Sound legal support begins with understanding.”</div></div>
+        <div class="panel-small">Legal Excellence · Professional Integrity · Trusted Relationships</div>
+      </aside>
+    </div>
+  </section>
+  <div class="trust-strip"><div class="container trust-inner"><span>Professional Integrity</span><span>Careful Document Review</span><span>Clear Communication</span><span>Client-focused Approach</span></div></div>
+
+  <section class="section">
+    <div class="container intro-grid">
+      <div class="section-heading"><span class="eyebrow">Welcome to Impulse Associates</span><h2>Thoughtful legal support, grounded in understanding.</h2></div>
+      <div>
+        <p>At Impulse Associates, we believe that sound legal support begins with understanding. Every property matter comes with its own documents, circumstances and objectives. We take the time to understand the requirements involved and approach each matter with care, clarity and professional responsibility.</p>
+        <p>Based in Chennai, our firm focuses on real estate-related legal services and property documentation. Our approach combines careful document review, practical understanding and clear communication to help clients better understand the legal aspects of their matters.</p>
+        <p>We are committed to handling every assignment with integrity, attention to detail and respect for the client's requirements.</p>
+        <a class="btn btn-primary" href="about.html">More About Us <span>↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:#f0eee9">
+    <div class="container">
+      <div class="section-heading"><span class="eyebrow">Our Key Focus Areas</span><h2>Focused legal assistance for property matters.</h2><p>Our practice is centred on real estate-related legal support and the documentation requirements that accompany property matters.</p></div>
+      <div class="focus-grid">
+        <article class="focus-card"><span class="card-number">01</span><h3>Real Estate Legal Services</h3><p>Legal support relating to property matters and transactions.</p></article>
+        <article class="focus-card"><span class="card-number">02</span><h3>Property Documentation</h3><p>Preparation, review and scrutiny of relevant property documents.</p></article>
+        <article class="focus-card"><span class="card-number">03</span><h3>Legal Opinions & Title Due Diligence</h3><p>Careful examination of title documents and available property records.</p></article>
+        <article class="focus-card"><span class="card-number">04</span><h3>Funding Coordination</h3><p>Coordination support in relation to documentation requirements for property-linked funding processes.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="commitment"><div class="container commitment-inner"><h2>Our commitment is simple.</h2><p>Understanding your requirements. Providing considered legal support. Building lasting professional relationships.</p></div></section>
+</main>
+
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div><img class="footer-logo" src="assets/impulse-associates-logo.jpg" alt="Impulse Associates"><div class="footer-tagline">Legal Excellence · Professional Integrity · Trusted Relationships</div></div>
+      <div class="footer-links"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services & Contact</a><a href="mailto:impulseassociate@gmail.com">Email</a></div>
+    </div>
+    <div class="footer-bottom"><span>IMPULSE ASSOCIATES | Chennai, Tamil Nadu, India</span><span>Copyright © 2026 Impulse Associates. All Rights Reserved.</span></div>
+  </div>
+</footer>
+<script>
+const toggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.nav-links');
+if (toggle && nav) toggle.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', String(open));
+  toggle.textContent = open ? '×' : '☰';
+});
+</script>
+
+</body>
+</html>
